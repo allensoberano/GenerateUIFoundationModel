@@ -1,0 +1,76 @@
+# Swift & Xcode
+
+# Build artifacts
+build/
+DerivedData/
+
+# Xcode user data
+*.xcuserstate
+**/*.xcuserdatad/
+**/*.xcscmblueprint
+
+# Xcode shared/user settings
+**/xcshareddata/WorkspaceSettings.xcsettings
+
+# Breakpoints and debugger state
+**/xcshareddata/xcdebugger/Breakpoints_v2.xcbkptlist
+**/xcuserdata/**/xcdebugger/Breakpoints_v2.xcbkptlist
+
+# Swift Package Manager
+.swiftpm/
+.build/
+Package.resolved
+
+# CocoaPods
+Pods/
+*.lock
+
+# Carthage
+Carthage/Build/
+
+# Accio dependency manager
+Dependencies/
+.accio/
+
+# Fastlane
+fastlane/report.xml
+fastlane/Preview.html
+fastlane/screenshots/
+fastlane/test_output/
+
+# Code coverage
+*.xccovreport
+*.xccovarchive
+**/Logs/Test/*.xcresult
+
+# Archives
+*.xcarchive
+
+# Playgrounds
+timeline.xctimeline
+playground.xcworkspace
+
+# SwiftPM Xcode integration
+.project.xcworkspace
+
+# SwiftData / Core Data generated files (if generated at build)
+*.momd
+*.mom
+*.sqlite
+*.sqlite-shm
+*.sqlite-wal
+
+# User-specific files
+*.swp
+*.swo
+*.DS_Store
+*.orig
+
+# SwiftLint / SwiftFormat caches
+.swiftlint.cache
+.swiftformat
+
+# Misc
+.idea/
+.vscode/
+*.iml
